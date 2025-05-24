@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+body,html
+{
+    background-color:#0F172A ;
+    height: 100%;
+    width: 100%;
+    color: aliceblue;
+
+}
+
+.leftpart-design{
+    padding-left: 0%;
+}
